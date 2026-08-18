@@ -1,108 +1,72 @@
-\# Bank Marketing Analysis
+📊 Bank Marketing Analysis
+📌 Project Overview
+This project explores the Bank Marketing dataset using Python, Pandas, SQLite, SQL, Matplotlib, and Seaborn. The goal is to analyze customer behavior and identify factors influencing term deposit subscriptions.
 
+🛠 Technologies Used
+Python
 
+Pandas
 
-\## 📌 Project Overview
+NumPy
 
-This project analyzes a Bank Marketing dataset using Python, Pandas, SQLite, SQL, Matplotlib, and Seaborn to understand customer behavior and term deposit subscriptions.
+Matplotlib
 
+Seaborn
 
+SQLite
 
-\## 🛠 Technologies Used
+SQL
 
-\- Python
+Jupyter Notebook
 
-\- Pandas
+🎯 Objectives
+Data Cleaning
 
-\- NumPy
+Exploratory Data Analysis (EDA)
 
-\- Matplotlib
+SQL-based Analysis
 
-\- Seaborn
+Data Visualization
 
-\- SQLite
+Business Insights & Recommendations
 
-\- SQL
+📂 Dataset
+The dataset includes:
 
-\- Jupyter Notebook
+Customer demographics
 
+Account details
 
+Marketing campaign information
 
-\## 🎯 Objectives
+Subscription status (term deposit)
 
-\- Data Cleaning
+📊 Key Insights
+Customers with higher balances are more likely to subscribe.
 
-\- Exploratory Data Analysis (EDA)
+Age and job type significantly influence subscription rates.
 
-\- SQL Analysis
+Housing loans impact customer decisions.
 
-\- Data Visualization
+Campaign duration affects overall success.
 
-\- Business Insights
-
-
-
-\## 📂 Dataset
-
-The dataset contains customer demographic information, account details, marketing campaign information, and subscription status.
-
-
-
-\## 📊 Key Insights
-
-\- Customers with higher balances are more likely to subscribe.
-
-\- Age and job influence subscription rates.
-
-\- Housing loans impact customer behavior.
-
-\- Campaign duration affects success rate.
-
-
-
-\## 📁 Project Structure
-
-
-
+📁 Project Structure
+Code
 Bank-Marketing-Analysis/
-
-│── Bank\_Marketing\_Analysis.ipynb
-
-│── Bank\_Marketing\_Cleaned.csv
-
-│── bank\_marketing.db
-
+│── Bank_Marketing_Analysis.ipynb
+│── Bank_Marketing_Cleaned.csv
+│── bank_marketing.db
 └── README.md
+🚀 How to Run
+Clone the repository.
 
+Install required libraries:
 
-
-\## 🚀 How to Run
-
-
-
-1\. Clone the repository.
-
-2\. Install required libraries.
-
-
-
-```bash
-
+bash
 pip install pandas numpy matplotlib seaborn
+Open the Jupyter Notebook.
 
-```
+Run all cells sequentially.
 
-
-
-3\. Open the Jupyter Notebook.
-
-4\. Run all notebook cells.
-
-
-
-\## 👨‍💻 Author
-
-
-
-\*\*Vishal Ingawale\*\*
-
+👨‍💻 Author
+Vishal Ingawale
